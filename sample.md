@@ -1,0 +1,1 @@
+![](https://github.com/srnxb/python-Icp1/blob/master/icp2/studentweights%20output.PNG)
