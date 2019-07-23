@@ -9,7 +9,7 @@ Approaches:
 The lab focuses on learning different models like linear regression, logistic regression, Convolutional Neural Networks, LSTM using tensorflow and keras library.
 1. To start with the first question is regarding linear regression and the code is as follows
  
-
+![](https://github.com/srnxb/python-Icp1/blob/master/deep_learning_lab/CNNforspamoutput1.PNG)
  
 
  
