@@ -1,6 +1,7 @@
+The lab 2 is about deep learning concepts and applications. We use different models in deep learning for image classification, text classification etc. Here for the lab the CNN, LSTM, Logistic Regression, Linear Regression models have been applied.
 
+1. The first task is application of linear regression on Boston housing dataset. The results I have obtained are as follows
 
- https://github.com/srnxb/python-Icp1/blob/master/deep_learning_lab/LAB2report.docx
 
 
  
