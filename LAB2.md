@@ -26,6 +26,7 @@ The accuracy obtained is 1.05. As the hyperparameters values are increased the a
 ![](https://github.com/srnxb/python-Icp1/blob/master/deep_learning_lab/CNNforspamoutput1.PNG)
 
 ![](https://github.com/srnxb/python-Icp1/blob/master/deep_learning_lab/CNNforspamoutput2.PNG)
+
 4. The LSTM implementation on Spam data is as follows
 
 ![](https://github.com/srnxb/python-Icp1/blob/master/deep_learning_lab/LSTMforSpam.PNG)
