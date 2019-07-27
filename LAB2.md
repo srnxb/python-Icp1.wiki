@@ -46,8 +46,11 @@ Then the model is defined, trained and evaluated for accuracy and loss.
 **Datasets:**
 
 MNIST
+
 heart.csv
+
 spam.csv
+
 Boston.csv
 
 **Evaluation and Discussion:**
