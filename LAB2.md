@@ -6,8 +6,7 @@ Objective:
 The main objective of the concepts is to achieve highest possible accuracy and very minimal loss by applying the models.
 
 1. The first task is application of linear regression on Boston housing dataset. The results I have obtained are as follows
-https://github.com/srnxb/python-Icp1/blob/master/deep_learning_lab/linearregressionoutput.PNG
-
+![](https://github.com/srnxb/python-Icp1/blob/master/deep_learning_lab/linearregressionoutput.PNG)
 The loss and mean absolute error have been plotted in the tensorboard. Changing the parameters have affect on the loss and accuracy. As the batch size is increased the loss and the mean absolute error also increase. As the batch size is decreased the loss and MAE decrease.
 When the optimizer is changed it rises a type error as per my code.
 When the activation function is changed the loss and the MAE change. When the activation function is sigmoid or tanh the MAE and loss are quite high whereas when the activation function is to relu the MAE and loss obtained are the least.
