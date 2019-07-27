@@ -1,9 +1,9 @@
 
-Introduction:
+ **Introduction:**
 
 The lab 2 is about deep learning concepts and applications. We use different models in deep learning for image classification, text classification etc. Here for the lab the CNN, LSTM, Logistic Regression, Linear Regression models have been applied.
 
-Objective:
+**Objective:**
 
 The main objective of the concepts is to achieve highest possible accuracy and very minimal loss by applying the models.
 
@@ -37,23 +37,23 @@ The accuracy obtained for CNN is 99% and the loss is 0.42 as per my code. The ac
 
 ![](https://github.com/srnxb/python-Icp1/blob/master/deep_learning_lab/ImageclassificationCNNoutput.PNG)
 
-Workflow:
+**Workflow:**
 
 The dataset is first imported and the data in it is read from the respective csv file.
 Then the model is defined, trained and evaluated for accuracy and loss.
 
-Datasets:
+**Datasets:**
 
 MNIST
 heart.csv
 spam.csv
 Boston.csv
 
-Evaluation and Discussion:
+**Evaluation and Discussion:**
 
 The best model depends on the parameters given in the code. The accuracy and loss are obtained different for different parameters. The best model should have high accuracy and low loss.
 
-Conclusion:
+**Conclusion:**
 
 The lab work for second module has thus been completed successfully as per requirements.
 
